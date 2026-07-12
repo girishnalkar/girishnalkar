@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Second-year Computer Science student passionate about technology, problem-solving, and software development.<br>🧠 Strong understanding of Data Structures, Algorithms, and logical thinking.<br>💡 Always eager to explore innovative tech solutions and learn modern industry standards.<br>🤝 A proactive team player who enjoys collaboration, sharing ideas, and building impactful projects.<br>📚 Continuously learning and improving skills in programming, development, and emerging technologies.<br>⚡ Enthusiastic about turning ideas into real-world applications through clean and efficient code.
+🚀 Third-year Computer Science student passionate about technology, problem-solving, and software development.<br>🧠 Strong understanding of Data Structures, Algorithms, and logical thinking.<br>💡 Always eager to explore innovative tech solutions and learn modern industry standards.<br>🤝 A proactive team player who enjoys collaboration, sharing ideas, and building impactful projects.<br>📚 Continuously learning and improving skills in programming, development, and emerging technologies.<br>⚡ Enthusiastic about turning ideas into real-world applications through clean and efficient code.
 
 
 ## 🌐 Socials:
